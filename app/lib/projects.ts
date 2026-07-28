@@ -14,6 +14,15 @@ export type Project = {
 export const projectsByCategory: Record<ProjectCategory, Project[]> = {
   "Proyectos": [
     {
+      title: "Blue Velvet",
+      description: "Plataforma web para la pastelería Blue Velvet, especializada en la venta de tortas, postres y dulces artesanales. Incluye catálogo de productos con imágenes detalladas, sistema de pedidos personalizados, y una interfaz moderna y responsive para una experiencia de compra fluida.",
+      tech: ["TypeScript", "React", "Next.js", "JavaScript", "CSS", "HTML"],
+      status: "Completado",
+      link: "https://blue-velvet-pastry-house.vercel.app/",
+      repo: "https://github.com/NachoLedesma33/Blue-Velvet",
+      images: ["/blue-velvet/1placeholder2.webp", "/blue-velvet/2bluevelvet.webp", "/blue-velvet/3bluevelvet.webp", "/blue-velvet/4bluevelvet.webp", "/blue-velvet/5bluevlevet.webp", "/blue-velvet/6bluevelvet.webp", "/blue-velvet/7bluevelvet.webp"],
+    },
+    {
       title: "QueryLab",
       description: "Laboratorio interactivo de consultas SQL/GraphQL: una aplicación completa para explorar bases de datos, aprender SQL y practicar consultas a través de 30 ejercicios guiados.",
       tech: ["TypeScript", "React", "Vite", "Java", "Spring Boot", "CSS", "JavaScript", "Dockerfile", "HTML"],
@@ -168,7 +177,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
       link: "https://nacholedesma33.github.io/budgetApp/",
       repo: "https://github.com/NachoLedesma33/budgetApp",
       images: ["/budget-app/PlaceholderBudget.webp", "/budget-app/2budget.webp", "/budget-app/3budget.webp"],
-    }
+    },
   ],
   "Juegos (Extra)": [
     {
