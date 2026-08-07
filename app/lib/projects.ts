@@ -23,6 +23,22 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
       images: ["/blue-velvet/1placeholder2.webp", "/blue-velvet/2bluevelvet.webp", "/blue-velvet/3bluevelvet.webp", "/blue-velvet/4bluevelvet.webp", "/blue-velvet/5bluevlevet.webp", "/blue-velvet/6bluevelvet.webp", "/blue-velvet/7bluevelvet.webp"],
     },
     {
+      title: "TyperReflex",
+      description: "Test de mecanografía minimalista inspirado en monkeytype para medir WPM, precisión y consistencia. Incluye modos tiempo, palabras, zen y práctica dedicada, historial persistente con récords personales, gráficos de evolución y heatmap de errores (recharts), temas de fondo y paletas de acento, atajos de teclado, settings persistentes y PWA instalable con soporte offline.",
+      tech: ["React 19", "TypeScript", "Vite", "Tailwind CSS 4", "CSS", "JavaScript", "HTML", "PWA", "Radix UI", "Recharts"],
+      status: "Completado",
+      link: "https://typer-reflex.vercel.app/",
+      repo: "https://github.com/NachoLedesma33/TyperReflex",
+      images: [
+        "/typer-reflex/1placeholdertyperflex.png",
+        "/typer-reflex/2typerreflex.png",
+        "/typer-reflex/3typerreflex.png",
+        "/typer-reflex/4typerreflex.png",
+        "/typer-reflex/5typerreflex.png",
+        "/typer-reflex/6typerreflex.png",
+      ],
+    },
+    {
       title: "QueryLab",
       description: "Laboratorio interactivo de consultas SQL/GraphQL: una aplicación completa para explorar bases de datos, aprender SQL y practicar consultas a través de 30 ejercicios guiados.",
       tech: ["TypeScript", "React", "Vite", "Java", "Spring Boot", "CSS", "JavaScript", "Dockerfile", "HTML"],
@@ -34,7 +50,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
     {
       title: "En Ritmo",
       description: "Dashboard interactivo para el seguimiento y análisis de productividad personal. Implementa métricas en tiempo real, gráficos dinámicos y sistema de gestión de tareas con interfaz moderna y responsive diseñada para optimizar el rendimiento diario.",
-      tech: ["TypeScript", "CSS3", "TailwindCSS", "HTML", "React", "Vite"],
+      tech: ["TypeScript", "CSS3", "TailwindCSS", "HTML", "React", "Vite", "PWA"],
       status: "Completado",
       link: "https://dashboard-productividad-ledesma.vercel.app/",
       repo: "https://github.com/NachoLedesma33/dashboard-productividad",
