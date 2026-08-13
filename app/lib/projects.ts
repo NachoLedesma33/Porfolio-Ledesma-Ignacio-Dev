@@ -214,6 +214,20 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
       ],
     },
     {
+      title: "Tetris",
+      description: "Juego clásico de Tetris implementado con React 18, TypeScript y Vite. Incluye mecánicas de caída de piezas, rotación, líneas completas, sistema de puntuación y modos de juego múltiples. Gráficos 2D con Canvas API y controles responsivos.",
+      tech: ["React 18", "TypeScript", "Vite", "Three.js", "Zustand", "Web Audio API"],
+      status: "Completado",
+      link: "https://tetris-game-li.vercel.app/",
+      repo: "https://github.com/NachoLedesma33/tetris-game-li",
+      images: [
+        "/tetris-game/1placeholdertetris.png",
+        "/tetris-game/2tetrisgame.png",
+        "/tetris-game/3tetrisgame.png",
+        "/tetris-game/4tetrisgame.png",
+      ],
+    },
+    {
       title: "Lights Out",
       description: "Juego clásico de rompecabezas Lights Out implementado con React 19 y TypeScript. El tablero consiste en una cuadrícula de luces que deben apagarse todas para ganar. Incluye múltiples resolutores algorítmicos: BFS, A* y álgebra lineal sobre GF(2), además de animaciones fluidas con Framer Motion, estado global con Zustand y componentes de UI con Radix.",
       tech: ["React 19", "TypeScript", "Vite 8", "Tailwind CSS v4", "Framer Motion", "Zustand", "Radix UI", "React Router v6", "BFS", "A*"],
