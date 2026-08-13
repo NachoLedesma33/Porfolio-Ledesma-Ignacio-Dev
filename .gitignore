@@ -62,6 +62,10 @@ next-env.d.ts
 .agents/node_modules/agents/node_modules/*
 .agents/node_modules/agents/node_modules/.*
 
+# IDE
+/.vscode/
+/.idea/
+
 # graphify
 /graphify-out/
 .opencode
