@@ -66,6 +66,9 @@ next-env.d.ts
 /.vscode/
 /.idea/
 
+# herramientas Opencode/.devin (configuración local, no commitear)
+.devin/
+
 # graphify
 /graphify-out/
 .opencode
