@@ -195,7 +195,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
       images: ["/budget-app/PlaceholderBudget.webp", "/budget-app/2budget.webp", "/budget-app/3budget.webp"],
     },
   ],
-  "Juegos (Extra)": [
+  "Juegos (extras para tu diversión)": [
     {
       title: "Pac-Man",
       description: "Recreación fiel del clásico arcade de los 80 con mecánicas originales: comé puntos, evitá fantasmas, usá power pellets y recogé frutas para sumar puntos extra. Incluye 3 niveles de dificultad progresiva, mapa clásico, sistema de puntuación, animaciones fluidas con Canvas API y efectos de sonido con Web Audio API.",
