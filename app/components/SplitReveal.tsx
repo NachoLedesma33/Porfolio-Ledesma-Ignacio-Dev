@@ -16,26 +16,34 @@ export default function SplitReveal({
   text,
   className = "",
   as: Tag = "p",
+  forceVisible = false,
 }: {
   text: string;
   className?: string;
   as?: "p" | "span" | "h1" | "h2" | "h3";
+  forceVisible?: boolean;
 }) {
-  const [isVisible, setIsVisible] = useState(false);
+  const [isVisible, setIsVisible] = useState(forceVisible);
   const ref = useRef<HTMLElement | null>(null);
   const setRef = (el: HTMLElement | null) => { ref.current = el; };
   const words = text.split(" ");
   const reducedMotion = usePrefersReducedMotion();
+  const shouldAnimate = reducedMotion || forceVisible;
 
   useEffect(() => {
-    if (reducedMotion || isVisible) return;
+    if (shouldAnimate || isVisible) return;
 
     const el = ref.current;
     if (!el) return;
 
+    const fallbackTimer = setTimeout(() => {
+      setIsVisible(true);
+    }, 800);
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
+          clearTimeout(fallbackTimer);
           setTimeout(() => setIsVisible(true), 150);
           observer.disconnect();
         }
@@ -44,10 +52,13 @@ export default function SplitReveal({
     );
 
     observer.observe(el);
-    return () => observer.disconnect();
-  }, [reducedMotion, isVisible]);
+    return () => {
+      observer.disconnect();
+      clearTimeout(fallbackTimer);
+    };
+  }, [shouldAnimate, isVisible]);
 
-  if (reducedMotion) {
+  if (shouldAnimate) {
     return <Tag className={className}>{text}</Tag>;
   }
 

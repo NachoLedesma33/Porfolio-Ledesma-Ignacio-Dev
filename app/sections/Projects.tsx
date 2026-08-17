@@ -163,7 +163,7 @@ const Projects = memo(function Projects({ active = true }: { active?: boolean })
                 <div className="space-y-6">
                   <div>
                     <h3 className="text-lg font-semibold text-stone-900 dark:text-stone-50 mb-2">Descripción</h3>
-                    <SplitReveal text={selectedProject.description} className="text-stone-900 dark:text-stone-200" />
+                    <SplitReveal text={selectedProject.description} className="text-stone-900 dark:text-stone-200 leading-relaxed" forceVisible />
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-stone-900 dark:text-stone-50 mb-2">Tecnologías</h3>
