@@ -1,4 +1,4 @@
-export type ProjectCategory = "Proyectos" | "Juegos (Extra)";
+export type ProjectCategory = "Proyectos" | "Juegos (extras para tu diversión)";
 
 export type Project = {
   title: string;
@@ -263,6 +263,23 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
       ],
     },
     {
+      title: "Tateti Arcade 3D",
+      description: "Tres en Raya arcade retro en 3D con múltiples tableros (3x3, 4x4, 6x6), IA con dificultades (fácil, medio, difícil con Minimax + poda alfa-beta), modo PvP local, marcador persistente en localStorage, escena 3D con plataforma de neón, fichas animadas, línea ganadora luminosa, FX de bloom, scanlines, aberración cromática y audio sintetizado con Web Audio API.",
+      tech: ["Vite 8", "React 19", "React Three Fiber 9", "three.js", "drei", "postprocessing", "TailwindCSS 4", "Playwright"],
+      status: "Completado",
+      link: "https://tateti-game-xi.vercel.app/",
+      repo: "https://github.com/NachoLedesma33/tateti-game",
+      images: [
+        "/tateti-game/1placeholdertateti.png",
+        "/tateti-game/2tateti .png",
+        "/tateti-game/3tateti.png",
+        "/tateti-game/4tateti.png",
+        "/tateti-game/5tateti.png",
+        "/tateti-game/6tateti .png",
+        "/tateti-game/7tateti.png",
+      ],
+    },
+    {
       title: "Game 2048",
       description: "¡Bienvenido al clásico juego 2048 implementado con HTML, CSS y JavaScript puro! Este proyecto es una versión moderna y responsive del popular juego de rompecabezas numérico con interfaz limpia, sistema de puntuación, tema claro/oscuro y compatible con teclado y pantallas táctiles.",
       tech: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
@@ -283,7 +300,7 @@ export const projectsByCategory: Record<ProjectCategory, Project[]> = {
   ]
 };
 
-export const projectCategories: ProjectCategory[] = ["Proyectos", "Juegos (Extra)"];
+export const projectCategories: ProjectCategory[] = ["Proyectos", "Juegos (extras para tu diversión)"];
 
 export function getProjectCount(): number {
   return Object.values(projectsByCategory).reduce((sum, arr) => sum + arr.length, 0);
