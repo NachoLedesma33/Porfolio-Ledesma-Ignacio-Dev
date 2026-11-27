@@ -42,7 +42,7 @@ describe("POST /api/contact", () => {
     const res = await POST(makeRequest({ name: "Test", email: "a@b.com", message: "Hello world!!" }));
     expect(res.status).toBe(500);
     const body = await res.json();
-    expect(body.error).toMatch(/RESEND_API_KEY missing/);
+    expect(body.error).toBe("No se pudo enviar el mensaje. Probá de nuevo más tarde.");
   });
 
   it("retorna 400 si el JSON es inválido", async () => {
@@ -54,14 +54,14 @@ describe("POST /api/contact", () => {
     const res = await POST(req);
     expect(res.status).toBe(400);
     const body = await res.json();
-    expect(body.error).toBe("Invalid JSON body");
+    expect(body.error).toBe("Cuerpo inválido.");
   });
 
   it("retorna 400 si name es muy corto", async () => {
     const res = await POST(makeRequest({ name: "A", email: "a@b.com", message: "Hello world!!" }));
     expect(res.status).toBe(400);
     const body = await res.json();
-    expect(body.error).toBe("Invalid name");
+    expect(body.error).toBe("Nombre inválido.");
   });
 
   it("retorna 400 si name es muy largo", async () => {
@@ -73,14 +73,14 @@ describe("POST /api/contact", () => {
     const res = await POST(makeRequest({ name: "Test", email: "not-email", message: "Hello world!!" }));
     expect(res.status).toBe(400);
     const body = await res.json();
-    expect(body.error).toBe("Invalid email");
+    expect(body.error).toBe("Email inválido.");
   });
 
   it("retorna 400 si message es muy corto", async () => {
     const res = await POST(makeRequest({ name: "Test", email: "a@b.com", message: "Hi" }));
     expect(res.status).toBe(400);
     const body = await res.json();
-    expect(body.error).toBe("Invalid message");
+    expect(body.error).toBe("Mensaje inválido.");
   });
 
   it("retorna 400 si message es muy largo", async () => {
@@ -107,7 +107,7 @@ describe("POST /api/contact", () => {
     const res = await POST(makeRequest({ name: "Test", email: "a@b.com", message: "Hello world!!" }));
     expect(res.status).toBe(502);
     const body = await res.json();
-    expect(body.error).toBe("Resend error");
+    expect(body.error).toBe("No se pudo enviar el mensaje. Probá de nuevo más tarde.");
   });
 
   it("rate limit: retorna 429 después de 5 requests", async () => {
@@ -119,6 +119,6 @@ describe("POST /api/contact", () => {
     const res = await POST(makeRequest({ name: "Test", email: "a@b.com", message: "Hello world!!" }));
     expect(res.status).toBe(429);
     const body = await res.json();
-    expect(body.error).toMatch(/Too many requests/);
+    expect(body.error).toBe("Demasiados mensajes. Probá de nuevo en un minuto.");
   });
 });
