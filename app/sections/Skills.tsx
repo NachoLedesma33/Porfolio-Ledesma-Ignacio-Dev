@@ -87,6 +87,12 @@ const Skills = memo(function Skills({ active = true }: { active?: boolean }) {
                         <div className="flex flex-col items-center justify-center">
                           {skill.svgl ? (
                             <SkillIcon route={skill.svgl} alt={`${skill.name} logo`} />
+                          ) : skill.icon ? (
+                            <skill.icon
+                              className="h-11 w-11 text-rose-600 dark:text-rose-300 transition-transform duration-200 ease-out hover:scale-110"
+                              strokeWidth={1.75}
+                              aria-hidden
+                            />
                           ) : (
                             <div className="text-2xl sm:text-3xl transition-transform duration-200 ease-out hover:scale-110" aria-hidden>
                               {skill.emoji}

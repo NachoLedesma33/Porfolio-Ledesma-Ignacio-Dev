@@ -72,3 +72,6 @@ next-env.d.ts
 # graphify
 /graphify-out/
 .opencode
+
+# serena (configuración local)
+.serena/
